@@ -1,0 +1,8 @@
+---
+id: tokyo-metro
+name: Tokyo Metro Status
+summary: Shows current status of Tokyo Metro lines
+desc: Displays the status of selected Tokyo Metro lines with animated train icons.
+author: Amit Shankar
+fileName: tokyo-metro.star
+packageName: tokyo-metro
